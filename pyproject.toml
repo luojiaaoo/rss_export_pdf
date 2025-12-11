@@ -1,0 +1,19 @@
+[project]
+name = "rss-export-pdf"
+version = "0.1.0"
+description = "用于rss源订阅网页爬取为pdf"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "drissionpage==4.1.1.2",
+    "httpx>=0.28.1",
+    "loguru>=0.7.3",
+    "pathvalidate>=3.3.1",
+    "python-dateutil>=2.9.0.post0",
+    "rss-parser>=2.1.1",
+    "tenacity>=9.1.2",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
